@@ -1,0 +1,13 @@
+{
+  "name": "ghas-demo-app",
+  "version": "1.0.0",
+  "description": "Demo application for GitHub Advanced Security",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "lodash": "4.17.15"
+  }
+}
