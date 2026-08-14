@@ -2,7 +2,7 @@ const express = require('express');
 const path = require('path');
 const app = express();
 const PORT = process.env.PORT || 3000;
-
+ 
 // ==========================================
 // DEMO 1: Secret Scanning
 // This is a high-entropy mock AWS credential.
