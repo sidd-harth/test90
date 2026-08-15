@@ -10,6 +10,7 @@ const PORT = process.env.PORT || 3000;
 // ==========================================
 const AWS_ACCESS_KEY_ID = "AKIAIOSFODNN7EXAMPLE"; 
 const AWS_SECRET_ACCESS_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"; 
+const my_test_token = "ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 
 app.get('/', (req, res) => {
     res.send('GHAS Demo App is running.');
